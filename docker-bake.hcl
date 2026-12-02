@@ -159,11 +159,11 @@ variable "OPENSSL_REPO" {
 
 
 variable "OPENSSL_CORE_VERSION" {
-  default = "3.5.9"
+  default = "3.5.10"
 }
 
 variable "OPENSSL_CORE_SHA256" {
-  default = "603f5602e2eef00d77fbd429d34dcd5822bb301757a1bc9cdb24c670f1eb859a"
+  default = "809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03"
 }
 
 # FIPS 140-3 certificate #4985 covers OpenSSL FIPS Provider 3.1.2: change only when a new certificate lists the version
@@ -181,7 +181,7 @@ variable "OPENSSL_STATIC_IMAGE" {
 }
 variable "OPENSSL_BUILD_BASE_VER" { default = "1-r11" }
 variable "OPENSSL_PERL_VER" { default = "5.44.0-r5" }
-variable "OPENSSL_LINUX_HEADERS_VER" { default = "7.3.6-r0" }
+variable "OPENSSL_LINUX_HEADERS_VER" { default = "7.3.7-r0" }
 variable "OPENSSL_WGET_VER" { default = "1.25.0-r21" }
 variable "OPENSSL_CA_CERTIFICATES_VER" { default = "20261020-r1" }
 variable "OPENSSL_LIBSTDC_PLUS_PLUS_VER" { default = "16.2.0-r5" }
@@ -192,7 +192,7 @@ variable "OPENSSL_PKGCONF_VER" { default = "3.0.11-r1" }
 variable "OPENSSL_PCRE_DEV_VER" { default = "8.45-r14" }
 variable "OPENSSL_ZLIB_DEV_VER" { default = "1.4-r0" }
 variable "OPENSSL_BASH_VER" { default = "5.3-r15" }
-variable "OPENSSL_CURL_VER" { default = "8.23.0-r4" }
+variable "OPENSSL_CURL_VER" { default = "8.23.0-r5" }
 variable "OPENSSL_JQ_VER" { default = "1.8.2-r5" }
 variable "OPENSSL_UNZIP_VER" { default = "6.0-r9" }
 variable "OPENSSL_APK_TOOLS_VER" { default = "2.14.13-r1" }
