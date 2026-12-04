@@ -177,13 +177,13 @@ variable "OPENSSL_FIPS_SHA256" {
 }
 
 variable "OPENSSL_STATIC_IMAGE" {
-  default = "cgr.dev/chainguard/static@sha256:599c3cd7597b84aa149c4282beecc8c6d4e1cb5c95dc8d982e70cd0a2a9147a2"
+  default = "cgr.dev/chainguard/static@sha256:218b3cb8fca3cd3a092905bf31228eaa4f1f9e5c3034ebfb3939e2661b2fec44"
 }
 variable "OPENSSL_BUILD_BASE_VER" { default = "1-r11" }
 variable "OPENSSL_PERL_VER" { default = "5.44.0-r5" }
 variable "OPENSSL_LINUX_HEADERS_VER" { default = "7.3.7-r0" }
 variable "OPENSSL_WGET_VER" { default = "1.25.0-r21" }
-variable "OPENSSL_CA_CERTIFICATES_VER" { default = "20261020-r1" }
+variable "OPENSSL_CA_CERTIFICATES_VER" { default = "20261118-r0" }
 variable "OPENSSL_LIBSTDC_PLUS_PLUS_VER" { default = "16.2.0-r5" }
 variable "OPENSSL_ZLIB_VER" { default = "1.4-r0" }
 variable "OPENSSL_TZDATA_VER" { default = "2026f-r1" }
