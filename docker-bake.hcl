@@ -181,7 +181,7 @@ variable "OPENSSL_STATIC_IMAGE" {
 }
 variable "OPENSSL_BUILD_BASE_VER" { default = "1-r11" }
 variable "OPENSSL_PERL_VER" { default = "5.44.0-r5" }
-variable "OPENSSL_LINUX_HEADERS_VER" { default = "7.3.7-r0" }
+variable "OPENSSL_LINUX_HEADERS_VER" { default = "7.3.8-r0" }
 variable "OPENSSL_WGET_VER" { default = "1.25.0-r21" }
 variable "OPENSSL_CA_CERTIFICATES_VER" { default = "20261118-r0" }
 variable "OPENSSL_LIBSTDC_PLUS_PLUS_VER" { default = "16.2.0-r5" }
