@@ -282,7 +282,7 @@ variable "OPENJDK_KEYSTORE_PWD" { default = "changeit" }
 variable "OPENJDK_ALPINE_IMAGE" { default = "alpine@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc" }
 variable "OPENJDK_LIBCRYPTO3_VER" { default = "3.6.5-r5" }
 variable "OPENJDK_LIBSSL3_VER" { default = "3.6.5-r5" }
-variable "OPENJDK_NCURSES_VER" { default = "6.6.20261128-r0" }
+variable "OPENJDK_NCURSES_VER" { default = "6.6.20261205-r0" }
 
 
 # ==========================================
