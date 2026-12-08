@@ -177,7 +177,7 @@ variable "OPENSSL_FIPS_SHA256" {
 }
 
 variable "OPENSSL_STATIC_IMAGE" {
-  default = "cgr.dev/chainguard/static@sha256:218b3cb8fca3cd3a092905bf31228eaa4f1f9e5c3034ebfb3939e2661b2fec44"
+  default = "cgr.dev/chainguard/static@sha256:9616212efb30553fb3426d2ce6dc82ff0c0199b209052683a76401331b654b80"
 }
 variable "OPENSSL_BUILD_BASE_VER" { default = "1-r11" }
 variable "OPENSSL_PERL_VER" { default = "5.44.0-r5" }
