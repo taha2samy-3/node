@@ -41,7 +41,7 @@ variable "NODE_24_FULL_VERSION" {
 }
 
 variable "NODE_26_FULL_VERSION" {
-  default = "26.14.0-r0"
+  default = "26.15.0-r0"
 }
 
 # ==========================================
@@ -70,8 +70,8 @@ variable "PHP_8_4_FULL_VERSION" { default = "8.4.28-r0" }
 variable "PHP_8_5_FULL_VERSION" { default = "8.5.13-r1" }
 
 # Composer for the PHP dev images, checked against getcomposer.org's published SHA-256
-variable "COMPOSER_VERSION" { default = "2.11.3" }
-variable "COMPOSER_SHA256" { default = "04f8b003da4e3a2459056591fbfebd02b4dc3e5adeb158616b90cf55a65113ec" }
+variable "COMPOSER_VERSION" { default = "2.11.4" }
+variable "COMPOSER_SHA256" { default = "564e8ef1c09f08d3e3244b652e61379ee5153a8ea014debce0490ac9f81ec8de" }
 
 # ==========================================
 # Python Versions
@@ -82,9 +82,9 @@ variable "PYTHON_REPO" {
 
 variable "PYTHON_3_10_FULL_VERSION" { default = "3.10.22-r7" }
 variable "PYTHON_3_11_FULL_VERSION" { default = "3.11.18-r2" }
-variable "PYTHON_3_12_FULL_VERSION" { default = "3.12.16_git20261116-r0" }
+variable "PYTHON_3_12_FULL_VERSION" { default = "3.12.16_git20261209-r0" }
 variable "PYTHON_3_13_FULL_VERSION" { default = "3.13.18_git20261208-r0" }
-variable "PYTHON_3_14_FULL_VERSION" { default = "3.14.10_git20261202-r0" }
+variable "PYTHON_3_14_FULL_VERSION" { default = "3.14.11_git20261209-r0" }
 
 # ==========================================
 # Bun Versions
