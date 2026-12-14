@@ -94,7 +94,7 @@ variable "BUN_REPO" {
 }
 
 variable "BUN_1_FULL_VERSION" {
-  default = "1.4.5-r0"
+  default = "1.4.5-r1"
 }
 
 # ==========================================
