@@ -41,7 +41,7 @@ variable "NODE_24_FULL_VERSION" {
 }
 
 variable "NODE_26_FULL_VERSION" {
-  default = "26.15.0-r0"
+  default = "26.15.0-r1"
 }
 
 # ==========================================
@@ -83,7 +83,7 @@ variable "PYTHON_REPO" {
 variable "PYTHON_3_10_FULL_VERSION" { default = "3.10.22-r7" }
 variable "PYTHON_3_11_FULL_VERSION" { default = "3.11.18-r2" }
 variable "PYTHON_3_12_FULL_VERSION" { default = "3.12.16_git20261209-r0" }
-variable "PYTHON_3_13_FULL_VERSION" { default = "3.13.18_git20261208-r0" }
+variable "PYTHON_3_13_FULL_VERSION" { default = "3.13.18_git20261215-r0" }
 variable "PYTHON_3_14_FULL_VERSION" { default = "3.14.11_git20261209-r0" }
 
 # ==========================================
