@@ -41,7 +41,7 @@ variable "NODE_24_FULL_VERSION" {
 }
 
 variable "NODE_26_FULL_VERSION" {
-  default = "26.15.0-r1"
+  default = "26.15.1-r0"
 }
 
 # ==========================================
@@ -64,10 +64,10 @@ variable "PHP_REPO" {
   default = "php"
 }
 
-variable "PHP_8_2_FULL_VERSION" { default = "8.2.36-r1" }
-variable "PHP_8_3_FULL_VERSION" { default = "8.3.37-r1" }
-variable "PHP_8_4_FULL_VERSION" { default = "8.4.28-r0" }
-variable "PHP_8_5_FULL_VERSION" { default = "8.5.13-r1" }
+variable "PHP_8_2_FULL_VERSION" { default = "8.2.37-r0" }
+variable "PHP_8_3_FULL_VERSION" { default = "8.3.38-r0" }
+variable "PHP_8_4_FULL_VERSION" { default = "8.4.29-r0" }
+variable "PHP_8_5_FULL_VERSION" { default = "8.5.14-r0" }
 
 # Composer for the PHP dev images, checked against getcomposer.org's published SHA-256
 variable "COMPOSER_VERSION" { default = "2.11.4" }
